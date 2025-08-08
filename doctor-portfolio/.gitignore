@@ -1,0 +1,4 @@
+storage/messages.jsonl
+vendor/
+.DS_Store
+*.log
